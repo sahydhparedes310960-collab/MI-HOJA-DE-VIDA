@@ -447,15 +447,27 @@ main {
         gap: 16px;
     }
 
+    .contenedor-habilidades .imagen,
+    .tarjeta-habilidad .imagen,
+    .habilidades .imagen {
+        display: block;
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+        margin: 12px auto;
+    }
+
     .tarjeta-habilidad,
     .proyecto {
         flex: 1 1 100%;
     }
 
     .proyecto__imagen {
+        display: block;
         width: 100%;
         max-width: 260px;
         height: auto;
+        margin: 14px auto;
     }
 
     .pie {
