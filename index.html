@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+  <!-- Configuración inicial, fuentes y estilos -->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,6 +15,7 @@
     <title>Portafolio de Sahydh Paredes</title>
   </head>
   <body class="cuerpo">
+    <!-- Encabezado y menú de navegación -->
     <header class="encabezado">
       <h1 class="encabezado__titulo">
         Soy Sahydh Rubert Nicolas Paredes Guevara
@@ -42,6 +44,7 @@
       </nav>
     </header>
 
+    <!-- Portada principal (Hero) -->
     <section class="hero">
       <div class="hero__contenedor">
         <span class="hero__etiqueta"
@@ -62,7 +65,9 @@
       </div>
     </section>
 
+    <!-- Contenido principal de la página -->
     <main class="contenido">
+      <!-- Sección de presentación personal -->
       <section id="presentacion" class="seccion_presentacion">
         <h2 class="seccion__titulo">¿QUIÉN SOY?</h2>
         <div class="presentacion_contenido">
@@ -90,6 +95,7 @@
         </div>
       </section>
 
+      <!-- Sección de habilidades -->
       <section id="habilidades" class="seccion">
         <h2 class="seccion__titulo">Mis Habilidades</h2>
         <p class="texto">
@@ -162,6 +168,7 @@
         </div>
       </section>
 
+      <!-- Sección de proyectos a futuro -->
       <section id="aspiraciones" class="seccion_proyectos">
         <h2 class="seccion__titulo">Mis Proyectos a Futuro</h2>
 
@@ -215,6 +222,7 @@
         </article>
       </section>
 
+      <!-- Bloque complementario con enlace externo -->
       <aside class="complemento">
         <h3 class="complemento__titulo">Te puede interesar</h3>
         <p class="texto_aside">
@@ -227,7 +235,7 @@
           >.
         </p>
       </aside>
-      <!--
+      <!-- Bloque comentado (no visible) con formulario y tabla de ejemplo
       <section id="formularios" class="seccion formularios">
         <h2 class="seccion__titulo">Formularios</h2>
 
@@ -291,6 +299,7 @@
       -->
     </main>
 
+    <!-- Pie de página -->
     <footer class="pie">
       <p class="pie__texto">
         2026 - Creado por Sahydh Rubert Nicolas Paredes Guevara.
@@ -303,6 +312,7 @@
         >
       </p>
     </footer>
+    <!-- Script para abrir y cerrar el menú en móviles -->
     <script>
       const botonMenu = document.querySelector(".menu-hamburguesa");
       const listaMenu = document.querySelector(".menu__lista");
